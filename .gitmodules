@@ -1,3 +1,6 @@
 [submodule "cvoverlayimg_git"]
 	path = cvoverlayimg_git
 	url = https://github.com/Kazuhito00/cvoverlayimg.git
+[submodule "pyhsafm"]
+	path = pyhsafm
+	url = https://github.com/kniwase/pyhsafm
